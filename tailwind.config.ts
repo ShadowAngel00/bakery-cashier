@@ -57,6 +57,16 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        bakery: {
+          warm: "hsl(var(--bakery-warm))",
+          cream: "hsl(var(--bakery-cream))",
+          gold: "hsl(var(--bakery-gold))",
+          success: "hsl(var(--bakery-success))",
+        },
+        receipt: {
+          bg: "hsl(var(--receipt-bg))",
+          border: "hsl(var(--receipt-border))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
